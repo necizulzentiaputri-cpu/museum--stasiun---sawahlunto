@@ -1,0 +1,297 @@
+/* Variabel Warna */
+:root {
+    --bg-body: #f5f1e8;
+    --bg-sand: #e6d5bd;
+    --bg-card-soft: #eee1d0;
+    --brown-darkest: #3d291b;
+    --brown-dark: #563b28;
+    --brown-medium: #65452e;
+    --brown-primary: #765237;
+    --brown-accent: #a8794f;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --white: #ffffff;
+}
+
+/* Reset & Pengaturan Umum */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    line-height: 1.7;
+}
+
+/* Header */
+.site-header {
+    background: linear-gradient(rgba(55, 35, 20, 0.85), rgba(55, 35, 20, 0.85)),
+                url("img/gedung museum.jpg") center / cover no-repeat;
+    color: var(--white);
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.site-header h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.site-header p {
+    max-width: 750px;
+    margin: 0 auto;
+    font-size: 17px;
+}
+
+/* Navigasi */
+.navbar {
+    background-color: var(--brown-dark);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.navbar a {
+    display: block;
+    color: var(--white);
+    text-decoration: none;
+    padding: 15px 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: var(--brown-accent);
+}
+
+/* Konten Utama */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+/* Hero / Beranda */
+.hero {
+    background-color: var(--bg-sand);
+    padding: 55px 35px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+.hero h2 {
+    color: var(--brown-dark);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: 0 auto 25px;
+}
+
+/* Tombol */
+.tombol {
+    display: inline-block;
+    background-color: var(--brown-primary);
+    color: var(--white);
+    padding: 11px 23px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.tombol:hover {
+    background-color: var(--brown-darkest);
+}
+
+/* Galeri */
+.galeri {
+    text-align: center;
+    padding: 35px 0;
+}
+
+.galeri h2,
+.informasi h2 {
+    color: var(--brown-medium);
+    margin-bottom: 15px;
+}
+
+.galeri > p {
+    margin-bottom: 25px;
+}
+
+.galeri-grid,
+.tiket-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.galeri-card {
+    background-color: var(--white);
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.galeri-card:hover {
+    transform: translateY(-5px);
+}
+
+.galeri-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.galeri-card figcaption {
+    padding: 14px;
+    font-weight: bold;
+    color: var(--brown-dark);
+}
+
+/* Bagian Informasi */
+.informasi {
+    background-color: var(--white);
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 9px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.informasi ul {
+    padding-left: 25px;
+    margin: 12px 0;
+}
+
+.informasi li {
+    margin-bottom: 7px;
+}
+
+.informasi .tombol {
+    margin-top: 15px;
+}
+
+/* Tiket Masuk */
+.tiket-grid {
+    margin: 20px 0;
+}
+
+.tiket-card {
+    background-color: var(--bg-card-soft);
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 8px;
+    border-bottom: 4px solid var(--brown-primary);
+}
+
+.tiket-card h3 {
+    color: var(--brown-dark);
+    margin-bottom: 10px;
+}
+
+.tiket-card p {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--brown-primary);
+}
+
+.tiket-card span {
+    font-size: 14px;
+}
+
+.catatan {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--text-muted);
+}
+
+/* Kontak */
+.kontak {
+    background-color: var(--bg-sand);
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 9px;
+}
+
+.kontak h2 {
+    color: var(--brown-dark);
+    margin-bottom: 12px;
+}
+
+.kontak a {
+    color: var(--brown-medium);
+    font-weight: bold;
+}
+
+.kontak a:hover {
+    color: var(--brown-accent);
+}
+
+/* Footer */
+footer {
+    background-color: var(--brown-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* Responsif Tablet & HP */
+@media screen and (max-width: 768px) {
+    .site-header h1 {
+        font-size: 27px;
+    }
+
+    .site-header p {
+        font-size: 15px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar a {
+        padding: 10px;
+    }
+
+    .galeri-grid,
+    .tiket-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 35px 20px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
